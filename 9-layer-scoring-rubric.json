@@ -1,0 +1,61 @@
+{
+  "model": "boringrank-9-layer-backlink-qualification-v1",
+  "license": "MIT",
+  "source": "https://boringrank.com/app/setup?demo=foldcheck&lang=en",
+  "layers": [
+    {
+      "layer": 1,
+      "id": "http_reachability",
+      "weight": 15,
+      "rule": "Unauthenticated GET returns HTTP 200"
+    },
+    {
+      "layer": 2,
+      "id": "indexability",
+      "weight": 15,
+      "rule": "No meta robots noindex and no X-Robots-Tag noindex header"
+    },
+    {
+      "layer": 3,
+      "id": "html_anchor_presence",
+      "weight": 15,
+      "rule": "Raw HTML contains <a href> pointing to target domain"
+    },
+    {
+      "layer": 4,
+      "id": "rel_attribution",
+      "weight": 15,
+      "rule": "Record exact rel attribute (dofollow if absent of nofollow/ugc/sponsored)"
+    },
+    {
+      "layer": 5,
+      "id": "authority_and_age",
+      "weight": 10,
+      "rule": "Verified DR / OpenPageRank and domain age"
+    },
+    {
+      "layer": 6,
+      "id": "neighborhood_hygiene",
+      "weight": 10,
+      "rule": "Zero spam/PBN/casino outbound link neighborhoods"
+    },
+    {
+      "layer": 7,
+      "id": "placement_and_anchor_fit",
+      "weight": 8,
+      "rule": "Supports deep links & natural Brand/Partial/Exact anchor distribution"
+    },
+    {
+      "layer": 8,
+      "id": "whitehat_policy_and_friction",
+      "weight": 6,
+      "rule": "Free tier available without forced reciprocal badge or paywall trap"
+    },
+    {
+      "layer": 9,
+      "id": "retention_and_gsc_impact",
+      "weight": 6,
+      "rule": "Re-verified at 1/7/14/30d intervals and correlated with GSC 28d clicks/rank"
+    }
+  ]
+}
