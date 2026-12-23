@@ -1,36 +1,25 @@
 # Backlink 9-Layer Audit Kit (by BoringRank)
 
-> **Open-source 9-layer backlink qualification model, zero-dependency logged-out HTML backlink & `noindex` verifier CLI, and empirical audit benchmark from 29 live websites + 1,950+ directories.**
-
-![29-Site Portfolio Real Backlink Audit](https://raw.githubusercontent.com/boringrank/.github/main/assets/boringrank-29sites-case-study-en.png)
+> Open-source scoring rubric and dependency-free CLI for checking public HTML, outbound links and `noindex` directives.
 
 - **Interactive Live Workspace Demo (No Signup):** [https://boringrank.com/app/setup?demo=foldcheck&lang=en](https://boringrank.com/app/setup?demo=foldcheck&lang=en)
 - **BoringRank SEO Agent (`/agent`):** [https://boringrank.com/agent?lang=en](https://boringrank.com/agent?lang=en)
 
 ---
 
-## 1. Empirical Benchmark (Real Production Data, Zero Fabricated Numbers)
+## 1. Backlink verification study
 
-### A. 29-Site Live Portfolio Backlink Audit (Nov 27, 2026 -> Dec 4, 2026)
-Across our own portfolio of **29 production web properties**, we audited **403 submitted backlink records** logged-out (167 unique URLs across 67 target domains):
+On December 4, 2026, BoringRank checked **363 source URL and target site pairs** while signed out. We found a matching link in **131 checks** (90 classified as dofollow and 41 as nofollow). In 207 checks the page loaded without a matching link in the returned HTML. The other 25 checks returned errors or failed.
 
-| Metric | Before (Nov 27, 2026 Audit) | After 9-Layer Screening + Auto Re-Check (Dec 4, 2026) |
-|---|---|---|
-| Tracked Records Audited | 403 | 363 |
-| Verified Live (`HTTP 200` + real `<a>`) | **49 (12.2%)** | **142 (39.1%)** |
-| Verified True `dofollow` | — (7 mislabeled as dofollow) | **43 verified** (`noopener`/`noreferrer`) |
-| Dead / Unreachable (`404`/`405`/`403`/`400`) | 16 | Auto-flagged as `Lost` on 1/7/14/30d schedule |
-| Toxic / PBN / Duplicate Submissions | 0 | 0 |
+Those 363 checks included **142 records previously marked live**. We found the link again in 125 cases. In 13 cases the page loaded but the link was missing from the HTML. Two pages returned 404 and two checks were inconclusive. JavaScript and redirects can affect the result, so a missing match needs a browser check.
 
-### B. Global Directory & Indexability Audit (Dec 2026)
-- **1,950+ free startup & SaaS directories audited logged-out**: **43.1%** failed basic link verification (broken forms, hidden `noindex`, undisclosed paywalls, or forced footer badge traps).
-- **10,300+ websites crawled**: **70 live sites** carried silent `noindex` directives blocking Google Search and AI answer engines (AEO).
+[Read the study and counting rules](https://boringrank.com/cases) · [Check a public listing](https://boringrank.com/backlink-check)
 
-### C. Live Interactive Demo Reference (`foldcheck.com`)
-Inspect the full real-time workspace at [boringrank.com/app/setup?demo=foldcheck&lang=en](https://boringrank.com/app/setup?demo=foldcheck&lang=en):
-- **DR 41 · 142 verified live backlinks** (112 dofollow across 7 tracked keyword groups)
-- **2,077-directory live catalog** screened across 9 qualification dimensions
-- **GSC 28-day performance**: `3,842 clicks` · `74K impressions` · `5.17% CTR` · `avg pos 9.4` (`website fold test tool #1.4`, `iphone duo simulator #2.3`, `foldable website test #3.1`)
+These results describe one sample on one date. They do not measure a 30-day retention rate, search index coverage or a ranking improvement.
+
+### Workspace example
+
+*The FoldCheck workspace shows example data for the walkthrough.*
 
 ![BoringRank Live Workspace](https://raw.githubusercontent.com/boringrank/.github/main/assets/boringrank-app-demo-live.png)
 
